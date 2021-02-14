@@ -12,6 +12,8 @@
 1. Click 'Translate' button and all the strings in the page will be translated.
 1. Review the translation and save.
 
+Video guide: https://youtu.be/62kumOG_ktI
+
 # How to generate Google API Key?
 
 1. Login to https://console.cloud.google.com/.
@@ -22,3 +24,5 @@
 1. Select 'Library' and search for 'Cloud Translation API' and enable it.
 1. Select 'Credentials' and create 'API key'.
 1. That's it, copy the key and use it in the Chrome extension settings.
+
+Video guide: https://youtu.be/cU4N4_a9DXw
