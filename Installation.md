@@ -25,4 +25,4 @@ Video guide: https://youtu.be/62kumOG_ktI
 1. Select 'Credentials' and create 'API key'.
 1. That's it, copy the key and use it in the Chrome extension settings.
 
-Video guide: https://youtu.be/cU4N4_a9DXw
+Video guide: https://youtu.be/KAQCRHJTbP0
