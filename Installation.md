@@ -48,5 +48,5 @@ Video guide: https://youtu.be/KAQCRHJTbP0
 9. Then the best option is to NOT select a region
 10. Then select "Review and create'
 11. After creation, select 'key'and 'endpoint' (currently only global is supported)
-12.This is the 'Endpoint' used for translation :https://api.cognitive.microsofttranslator.com/
+12. This is the 'Endpoint' used for translation https://api.cognitive.microsofttranslator.com/
 13. After that you can copy and paste the key into WordPress Translation Filler 
