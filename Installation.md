@@ -26,3 +26,27 @@ Video guide: https://youtu.be/62kumOG_ktI
 1. That's it, copy the key and use it in the Chrome extension settings.
 
 Video guide: https://youtu.be/KAQCRHJTbP0
+
+# How to generate Deepl API Key?
+
+1. Login to https://www.deepl.com/docs-api/accessing-the-api/
+2. If you do not have an account, then you need to create one
+3. Use dropdown under your name, and open "account"
+4. If you do not have a package activated, then choose one to activate "Free" or "Pro"
+5. After your plan has been activated you will receive a API key
+
+# How to generate Microsoft API key?
+
+1. Login to https://azure.microsoft.com/
+2. If you do not have an account create one, you can choose between 'free'and 'paid'
+3. Then if you are logged in, select 'portal'
+4. select cognitive service
+5. Select create
+6. Search for 'Translator'
+7. Select it, and select 'create'
+8. Select your plan
+9. Then the best option is to NOT select a region
+10. Then select "Review and create'
+11. After creation, select 'key'and 'endpoint' (currently only global is supported)
+12.This is the 'Endpoint' used for translation :https://api.cognitive.microsofttranslator.com/
+13. After that you can copy and paste the key into WordPress Translation Filler 
