@@ -11,6 +11,7 @@ The lines are stored with the locale id, so basically you can translate multiple
 
 ## Add translations into the database
 You can add translations into the database, by going into the editor panel, and click "Add translation"
+https://user-images.githubusercontent.com/28138634/131224028-27ad3e59-36aa-479f-8479-71cfa437979a.png)
 The record will then be added into the local database.
 If you want to correct an existing record, then simply go to the original, translate it again, and correct the translation.
 Then if the translation is correct, select the button "Add translation", it will modify the existing record with the new translation.
