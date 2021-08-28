@@ -1,4 +1,4 @@
-# Available shortcuts
+## # Available shortcuts
 
 `<table>
 <thead>
