@@ -22,3 +22,7 @@
 
 </tbody>
 </table>`
+
+With the shortcuts mentioned above, you can start the search for wrong verbs with the consistency tool.
+If there are results found, then new windows will be opened.
+Within the new window, you can replace the wrong verb with the shortkey Alt + r
