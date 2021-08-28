@@ -8,8 +8,9 @@ If it finds a verb that is not properly translated, it will replace the verb in 
 When done the checkbutton will become green.
 ![image](https://user-images.githubusercontent.com/28138634/131223619-a42f0ce6-83c7-4f62-a011-4892bd1bd91f.png)
 It will also mark the verb in the preview line of the translation. 
+![image](https://user-images.githubusercontent.com/28138634/131223628-0619435e-2402-4ffc-b93e-865e657e9ab3.png)
+And it will show a pop-up containing a list of replaced verbs.
 
-And it will show a pop-up containing a list of replaced verbs
 After the replacement is done, you need to select "Save", to update the current changed record.
 
 
