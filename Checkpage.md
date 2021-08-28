@@ -1,4 +1,4 @@
-# Check the contents of a page
+## # Check the contents of a page
 
 With this button, you can automatically check the contents of a translated page.
 
