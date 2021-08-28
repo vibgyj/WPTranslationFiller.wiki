@@ -25,6 +25,7 @@ It can be deleted via the development console.
 ## Import
 If for some reason you need to reinstall the add-on, and need to rebuild the database, then you can import it.
 To do this go into a project, and select "Import".
+https://user-images.githubusercontent.com/28138634/131223542-b714185e-2daf-4f23-a7f7-bb372bfc33a8.png)
 Wait for the end message, to make sure it is finished.
 
 ## Export
