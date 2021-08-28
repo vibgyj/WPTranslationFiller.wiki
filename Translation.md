@@ -4,6 +4,7 @@ With button "Translate" above the translation originals, you can translate the c
 After clicking the button, it will start spinning until all lines are translated.
 The translations will be shown in the preview field on the right of the originals.
 If you are on a already translated page, then you can still use this button to retranslate the page.
+![image](https://user-images.githubusercontent.com/28138634/131223542-b714185e-2daf-4f23-a7f7-bb372bfc33a8.png)
 
 ## # Entry translation
 You can also translate a single item, by clicking on "Details"
