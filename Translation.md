@@ -10,6 +10,8 @@ If you are on a already translated page, then you can still use this button to r
 You can also translate a single item, by clicking on "Details"
 Then within the new mask, a "Translate" button is also present.
 Clicking it will translate/retranslate the current line.
+![image](https://user-images.githubusercontent.com/28138634/131224028-27ad3e59-36aa-479f-8479-71cfa437979a.png)
+
 
 ## # Plurals
 Within WordPress translation, you will see some special lines present.
