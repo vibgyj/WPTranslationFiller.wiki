@@ -1,12 +1,12 @@
-# Overview
+## # Overview
 This document shows the tests performed on WordPress Translation Filler addon. The tests are taken on a standard WordPress installation with Chrome
 
-# Environment
+## # Environment
 * Hardware - Laptop/Desktop
 * Database - WordPress mysql
 * Extension Version - v1.1.0
 
-# Test Cases
+## # Test Cases
 ## Installation
 ### Test Case 1
 * Action: Download the addon and install it as temporary addon
