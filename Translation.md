@@ -11,6 +11,7 @@ You can also translate a single item, by clicking on "Details"
 Then within the new mask, a "Translate" button is also present.
 Clicking it will translate/retranslate the current line.
 ![image](https://user-images.githubusercontent.com/28138634/131224028-27ad3e59-36aa-479f-8479-71cfa437979a.png)
+
 ![image](https://user-images.githubusercontent.com/28138634/131224070-07be8e6a-37fb-49ba-b860-44864bcc7613.png)
 
 ## # Plurals
