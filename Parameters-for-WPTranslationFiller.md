@@ -1,4 +1,4 @@
-# Parameters needed for full working translation filler.
+# Parameters needed for full working add-on.
 
 ### Keys
 1. Google key
