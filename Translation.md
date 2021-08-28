@@ -1,16 +1,16 @@
-# Page translation
+## # Page translation
 
 With button "Translate" above the translation originals, you can translate the complete page
 After clicking the button, it will start spinning until all lines are translated.
 The translations will be shown in the preview field on the right of the originals.
 If you are on a already translated page, then you can still use this button to retranslate the page.
 
-# Entry translation
+## # Entry translation
 You can also translate a single item, by clicking on "Details"
 Then within the new mask, a "Translate" button is also present.
 Clicking it will translate/retranslate the current line.
 
-# Plurals
+## # Plurals
 Within WordPress translation, you will see some special lines present.
 The are called "Plurals", which obviously also need to be translated.
 Do not worry, the add-on will take care of plurals if they are present.
