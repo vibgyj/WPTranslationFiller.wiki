@@ -10,7 +10,7 @@ When done the checkbutton will become green.
 It will also mark the verb in the preview line of the translation. 
 ![image](https://user-images.githubusercontent.com/28138634/131223628-0619435e-2402-4ffc-b93e-865e657e9ab3.png)
 And it will show a pop-up containing a list of replaced verbs.
-
+![image](https://user-images.githubusercontent.com/28138634/131223600-d509b8f9-3c21-474d-8907-8c58dab867c0.png)
 After the replacement is done, you need to select "Save", to update the current changed record.
 
 
