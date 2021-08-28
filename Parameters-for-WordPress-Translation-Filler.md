@@ -1,0 +1,31 @@
+# Parameters needed for full working translation filler.
+
+### Keys
+1. Google key
+2. Deepl key
+3. Microsoft key
+
+Only one key is necessary to take full advantage of the add-on.
+
+### Selector
+With the selector you determine, which translator engine is used.
+
+### Destination language
+This field is necessary to set the target language to translate into.
+
+### Glossary file
+You need to upload the glossary for your locale.
+The add-on needs it to determine the quality of your translation.
+
+### Pre Translation Replace
+This table is used to pretranslate certain verbs. It can be useful to force the translation engine to translate it properly.
+
+### Post Translation Replace
+This table is used during translation, to replace verbs that are giving wrong translation
+
+### Show history
+This toggle can be set to show a label indicating, that there are previous translations present
+That can be useful if you want to see the difference in translation
+
+### Compare translations
+If there is a previous translation, then with this toggle set, within the edit mask the difference between a previous translation is shown
