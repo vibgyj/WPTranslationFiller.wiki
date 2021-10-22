@@ -11,7 +11,7 @@
 <tbody>
 <tr>
 <td>Start consistency entry</td>
-<td>Ctrl + Shift + &</td>
+<td>Alt + Shift + &</td>
 <td></td>
 </tr>
 <tr>
