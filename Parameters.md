@@ -1,5 +1,6 @@
 ![image](https://user-images.githubusercontent.com/28138634/131224141-00d01cd4-c9c6-4413-94c1-83b027492325.png)
 
+![image](https://user-images.githubusercontent.com/28138634/151525985-25b216c3-fb94-44a9-bd9c-db9ade85f9ce.png)
 
 
 ## # Parameters needed for full working add-on.
@@ -33,3 +34,10 @@ That can be useful if you want to see the difference in translation
 
 ### Compare translations
 If there is a previous translation, then with this toggle set, within the edit mask the difference between a previous translation is shown
+
+### Show GlotDict
+If GlotDict is activated, then the blue line of existing verbs will be shown
+
+### Convert words to lowercase except first word
+If this toggle is set, then all uppercase letters wil be set to lowercase, except the first letter on the line
+IF a verb contains more than one Capital, it will not be converted to lowercase
