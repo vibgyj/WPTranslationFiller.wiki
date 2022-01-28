@@ -1,6 +1,6 @@
 ![image](https://user-images.githubusercontent.com/28138634/131224141-00d01cd4-c9c6-4413-94c1-83b027492325.png)
 
-![](c:\temp\wptranslate.jpg)
+![image](c:\temp\wptranslate.jpg)
 
 ## # Parameters needed for full working add-on.
 
