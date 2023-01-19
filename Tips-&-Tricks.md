@@ -4,9 +4,12 @@ To improve that behavior no extra code is needed, just aad entries in pretransla
 * Pretranslate entries
 
   Use placeholders that are not translated by DeepL
+  & if present in text can cause a problem -- add to pretranslate: <x> & ,<x>&</x>  <-this replaces a & with a blank before and after the char
 * Postranslate entries
-
+  
   Replace the placeholders after translation by API
+  & if present in text and has been replaced -- add to posttranslate: <x>&</x>, &   <-put a space before and after &
+  
 ## Google
 * Pretranslate entries
 
