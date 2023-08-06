@@ -1,4 +1,4 @@
-## # TM function
+*## # TM function*
 
 With this function you can retrieve suggestions from translate.wordpress.org
 
