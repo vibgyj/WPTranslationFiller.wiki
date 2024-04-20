@@ -1,4 +1,4 @@
-### Bulksave
+### Bulk local
 
 This button will start saving all the records that are ticked with translations into your local database.
 This is how you use it:<br>
