@@ -1,6 +1,6 @@
 ### Bulksave
 
-This button will start saving all the record that are ticked with tranlations into your local database.
+This button will start saving all the record that are ticked with translations into your local database.
 This is how you use it:<br>
 1. Open an empty translation page.
 2. Translate the lines present.
@@ -9,4 +9,4 @@ This is how you use it:<br>
 5. Click on the button "Bulk local"<br>
 
 All selected records will be stored into your local database.<br>
-When you translate an empty page with the button "Local", then the translations that fit the orginals will be added from the local database.
+When you translate an empty page with the button "Local", then the translations that fit the originals will be added from the local database.
