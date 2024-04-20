@@ -7,5 +7,6 @@ This is how you use it:<br>
 3. Check the translations if they are properly translated.
 4. Select those records that are often used.
 5. Click on the button "Bulk local"<br>
+
 All selected records will be stores into your local database.<br>
 When you translate an empty page with the button "Local", then the translations that fit the orginals will be added from the local database.
