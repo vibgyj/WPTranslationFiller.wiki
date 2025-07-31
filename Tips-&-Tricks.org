@@ -33,6 +33,100 @@ Sorry&#44; jij,Je
 Sorry&#44; die,Die
 Sorry&#44; dit,Dit
 Sorry&#44; het,Het
-De words after the ";" need to be replaced as well, otherwise the sentence is incorrect
+De words after the ";" need to be replaced as well, otherwise the sentence is incorrect.
+
+## Formal handling
+Some locales also have a formal variant.
+Both DeepL and OpenAI will translate those originals into a Formal tone.
+The URL from translate.wordpress.org has the "formal" part in it. So the addon can determine to send the parameter to the API.
+However if you want to use the suggestions which are informal, you need to alter those manually, if there was no function to do that.
+But the latest version contains a function to replace informal verbs or formal verbs.
+Below a list how to do that for Dutch locale nl_NL
+##form:You,Je,U
+##form:you,je,u
+##form:Your,Je,Uw
+##form:yours,jou,u
+##form:your,je,uw
+##form:You've,Je,U
+##form:you've,je,u
+##form:You're,Je,U
+##form:You’re,Je,U
+##form:you’re,je,u
+##form:you're,je,u
+##form:You'd,Je,U
+##form:you'd,je,u
+##form:You'll,Je,U
+##form:You’ll,Je U
+##form:you’ll,u
+##form:you'll,je,u
+##form: aan u , aan uw 
+##form:kan u ,kunt u 
+##form:klik u ,klikt u 
+##form:kun uw ,kunt u 
+##form:kun u ,kunt u 
+##form:om je ,om uw 
+##form:op u site,op uw site
+##form:van u ,van uw 
+##form:Please,alstublieft
+##form: uw uw, u uw
+##form:U hebt ,U heeft 
+##form:U kunt u ,U kunt uw 
+##form: u u , u uw 
+##form: u wil , u wilt 
+##form:voordat uw ,voordat u 
+##form:voor u ,voor uw 
+##form:want uw kunt ,want u kunt 
+##form:wil u,wilt u
+##form:Wil u,Wilt u
+##form:zullen u ,zullen uw 
+##form:zul u ,zult u 
+
+If you have default suggestions it misses the "Please" word. But the original does contain it, so we can use it to add it into the translation
+So there is a function which will convert "Please" into the translation, and puts it standard after the first word in the sentence
+The first lines containing "You", "Your" etc need to be on top of the list
+
+## Default
+The other way around also works, for that you need the list below
+##def:Als u,Als je
+##def: alsjeblieft, 
+##def: alstublieft, 
+##def:a.u.b.,
+##def:Ben je zeker,Weet je zeker
+##def:dient je,dien je
+##def:Uw ,Je 
+##def:uw ,je 
+##def: U , Je 
+##def: u , je 
+##def: uw , je , uw , je 
+##def: Je Uw , jij je 
+##def: je heeft , je hebt 
+##def: jij , je 
+##def:Jouw,Je
+##def:jouw,je,je
+##def: jouwzelf , jezelf 
+##def: jou , je 
+##def:gaat je ,ga je 
+##def: gebruikt je , gebruik je 
+##def:Heeft je,Heb je
+##def:hoeft je,hoef je
+##def:Je heeft,Je hebt
+##def:je heeft,je hebt
+##def:klikt je,klik je
+##def:krijgt je,krijg je
+##def:logt je,log je
+##def:Kunt je,Kun je
+##def:kunt je ,kun je 
+##def:Je kun ,Je kunt 
+##def:leest je,lees je
+##def:navigeert je,navigeer je
+##def:slaat je,sla je
+##def:wilt ,wil 
+##def:voegt je,voeg je
+##def:werkt je,werk je
+##def:ziet je,zie je
+##def:zoekt je,zoek je
+##def:U heeft,Je hebt
+##def:U ,Je 
+##def:Uw ,Je 
 
  
