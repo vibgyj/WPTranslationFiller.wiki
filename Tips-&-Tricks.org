@@ -36,6 +36,7 @@ Sorry&#44; het,Het
 De words after the ";" need to be replaced as well, otherwise the sentence is incorrect.
 
 ## Formal handling
+
 Some locales also have a formal variant.
 Both DeepL and OpenAI will translate those originals into a Formal tone.
 The URL from translate.wordpress.org has the "formal" part in it. So the addon can determine to send the parameter to the API.
