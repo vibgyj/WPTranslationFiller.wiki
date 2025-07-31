@@ -35,7 +35,7 @@ Sorry&#44; dit,Dit
 Sorry&#44; het,Het
 De words after the ";" need to be replaced as well, otherwise the sentence is incorrect.
 
-## Formal handling
+** Formal handling
 
 Some locales also have a formal variant.
 Both DeepL and OpenAI will translate those originals into a Formal tone.
