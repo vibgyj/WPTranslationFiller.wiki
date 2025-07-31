@@ -37,8 +37,7 @@ Sorry&#44; jij,Je
 Sorry&#44; die,Die
 
 Sorry&#44; dit,Dit
-
-Sorry&#44; het,Het<br>
+Sorry&#44; het,Het
 
 De words after the ";" need to be replaced as well, otherwise the sentence is incorrect.
 
