@@ -35,8 +35,8 @@ Sorry& #44; die,Die<br>
 Sorry& #44; dit,Dit<br>
 Sorry& #44; het,Het<br>
 
-De words after the ";" need to be replaced as well, otherwise the sentence is incorrect.
-Important the blank between & and #44 needs to be removed within  the table
+De words after the ";" need to be replaced as well, otherwise the sentence is incorrect.<>
+### Important the blank between & and #44 needs to be removed within  the table
 
 ** Formal handling
 
