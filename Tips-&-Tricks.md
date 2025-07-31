@@ -28,12 +28,12 @@ To improve that behavior no extra code is needed, just add entries in pretransla
 -- add to pretranslate: '{ & }, & '
 -- to remove "Sorry", "Oeps" within the sentence by nothing, just add this into PostTranslate 
 
-Oeps&#44; de,De
-Sorry&#44; je,Je
-Sorry&#44; jij,Je
-Sorry&#44; die,Die
-Sorry&#44; dit,Dit
-Sorry&#44; het,Het
+Oeps&#44; de,De<br>
+Sorry&#44; je,Je<br>
+Sorry&#44; jij,Je<br>
+Sorry&#44; die,Die<br>
+Sorry&#44; dit,Dit<br>
+Sorry&#44; het,Het<br>
 
 De words after the ";" need to be replaced as well, otherwise the sentence is incorrect.
 
