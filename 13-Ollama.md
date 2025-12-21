@@ -1,0 +1,1 @@
+The Ollama API is a pretty new environment, which can be used online and local
